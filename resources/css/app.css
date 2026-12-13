@@ -73,7 +73,7 @@
     }
 
     .table-glass th {
-        @apply pb-3 font-medium;
+        @apply pb-3 px-4 font-medium;
     }
 
     .table-glass tbody {
@@ -81,6 +81,6 @@
     }
 
     .table-glass td {
-        @apply py-3.5;
+        @apply py-3.5 px-4;
     }
 }

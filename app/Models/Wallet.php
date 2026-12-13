@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Wallet extends Model
 {
-    protected $fillable = ['user_id', 'name', 'type', 'balance'];
+    protected $fillable = ['user_id', 'nama', 'type', 'balance'];
 
     protected function casts(): array
     {

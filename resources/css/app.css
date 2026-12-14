@@ -11,8 +11,7 @@
 @layer components {
     /* Floating-Pill Navbar Atas */
     .glass-pill {
-        @apply bg-emerald-950/30 bg-gradient-to-b from-emerald-400/[0.07] to-transparent backdrop-blur-xl border border-emerald-400/14 
-        border-t-emerald-300/21 shadow-2xl shadow-black/50 rounded-full;
+        @apply bg-emerald-950/65 bg-gradient-to-b from-emerald-400/[0.08] to-transparent backdrop-blur-xl border border-emerald-400/20 border-t-emerald-300/30 shadow-2xl shadow-black/50 rounded-full;
     }
 
     .nav-link {
@@ -20,26 +19,27 @@
     }
 
     .nav-link-active {
-        @apply px-4 py-2 rounded-full text-sm font-medium bg-orange-500 text-white shadow-sm shadow-orange-500/25 transition;
+        @apply px-4 py-2 rounded-full text-sm font-semibold bg-orange-500 text-white shadow-md shadow-orange-500/25 transition;
     }
 
+    /* Kartu Kaca Zamrud Gelap */
     .card {
-        @apply p-6 rounded-2xl bg-emerald-950/30 bg-gradient-to-b from-emerald-400/[0.07] to-transparent backdrop-blur-xl border 
-        border-emerald-400/10 border-t-emerald-300/15 shadow-xl shadow-black/40;
+        @apply p-6 rounded-2xl bg-emerald-950/55 bg-gradient-to-b from-emerald-400/[0.07] to-transparent backdrop-blur-xl border border-emerald-400/15 border-t-emerald-300/25 shadow-xl shadow-black/40;
     }
 
     .card-inner {
         @apply p-3.5 rounded-xl bg-emerald-900/25 border border-emerald-400/10;
     }
 
+    /* Tombol Aksen Oranye Koral & Sekunder */
     .btn-primary {
         @apply inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-400 text-white text-sm 
-        font-semibold shadow-md shadow-orange-500/10 transition cursor-pointer;
+        font-semibold tracking-tight shadow-lg shadow-orange-500/25 transition cursor-pointer;
     }
 
     .btn-secondary {
-        @apply inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-emerald-900/40 hover:bg-emerald-800/50 text-zinc-100 
-        text-sm font-medium border border-emerald-400/15 transition cursor-pointer;
+        @apply inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-emerald-900/40 hover:bg-emerald-800/50 text-zinc-100 text-sm 
+        font-medium tracking-tight border border-emerald-400/20 transition cursor-pointer;
     }
 
     .btn-danger {
@@ -49,7 +49,7 @@
 
     /* Form Input */
     .form-label {
-        @apply block text-xs font-medium text-zinc-400 mb-1.5;
+        @apply block text-xs font-medium tracking-wide text-zinc-300 mb-1.5;
     }
 
     .form-input {
@@ -59,7 +59,7 @@
 
     /* Badge & Tabel */
     .badge-neutral {
-        @apply px-2.5 py-0.5 rounded-full text-xs bg-emerald-900/20 text-emerald-200 border border-emerald-400/15;
+        @apply px-2.5 py-0.5 rounded-full text-[11px] font-medium tracking-wide bg-emerald-900/40 text-emerald-200 border border-emerald-400/15;
     }
 
     .table-glass {
@@ -67,11 +67,11 @@
     }
 
     .table-glass thead tr {
-        @apply border-b border-emerald-400/10 text-zinc-400 text-xs uppercase tracking-wider;
+        @apply border-b border-emerald-400/15 text-zinc-400 text-[11px] uppercase tracking-widest;
     }
 
     .table-glass th {
-        @apply pb-3 px-4 font-medium;
+        @apply pb-3 px-4 font-semibold;
     }
 
     .table-glass tbody {

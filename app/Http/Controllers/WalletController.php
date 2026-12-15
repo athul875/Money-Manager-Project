@@ -66,7 +66,7 @@ class WalletController extends Controller
     public function edit(Wallet $wallet)
     {
         abort_if($wallet->user_id !== Auth::id(), 403);
-        return view('wallet.edit', compact('wallet'));
+        return view('wallets.edit', compact('wallet'));
     }
 
     /**

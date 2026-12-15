@@ -32,7 +32,7 @@
 
             <div>
                 <label for="nama" class="form-label uppercase tracking-wider">
-                    Nama Dompet <span class="text-orange-400">*</span>
+                    Nama Dompet
                 </label>
                 <input type="text" id="nama" name="nama" value="{{ old('nama', $wallet->nama) }}" required autofocus 
                         class="form-input" placeholder="Contoh: BRI, Dana atau Shopeepay">
@@ -47,7 +47,7 @@
 
             <div>
                 <label for="type" class="form-label uppercase tracking-wider">
-                    Jenis Dompet <span class="text-orange-400">*</span>
+                    Jenis Dompet
                 </label>
                 <select id="type" name="type" required class="form-input">
                     <option value="Bank" {{ old('type', $wallet->type) === 'Bank' ? 'selected' : '' }}>Bank</option>
@@ -62,7 +62,7 @@
 
             <div>
                 <label for="balance" class="form-label uppercase tracking-wider">
-                    Saldo Awal <span class="text-orange-400">*</span>
+                    Saldo Awal
                 </label>
                 <div class="relative">
                     <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-sm font-semibold text-emerald-300 select-none">

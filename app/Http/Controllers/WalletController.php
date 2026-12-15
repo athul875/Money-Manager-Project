@@ -46,7 +46,7 @@ class WalletController extends Controller
             'user_id' => Auth::id(),
             'nama' => $validated['nama'],
             'type' => $validated['type'],
-            'balance' => $validated['balance'],
+            'balance' => $validated['balance'] ?? 0,
         ]);
 
         return redirect()->route('wallets.index')->with('success', 'Dompet baru berhasil ditambahkan.');

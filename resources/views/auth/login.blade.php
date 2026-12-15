@@ -29,8 +29,7 @@
                     </a>
                 @endif
             </div>
-            <input type="password" id="password" name="password" required
-                class="form-input" placeholder="••••••••">
+            <input type="password" id="password" name="password" requiredclass="form-input" placeholder="••••••••">
         </div>
 
         <div class="flex items-center gap-2 pt-0.5">
@@ -45,10 +44,13 @@
     <div class="mt-6 pt-4 border-t border-emerald-400/15 text-center space-y-2">
         <p class="text-xs text-zinc-400">
             Belum punya akun?
-            <a href="{{ route('register') }}" class="text-orange-400 hover:text-orange-300 font-semibold hover:underline transition">Daftar sekarang</a>
+            <a href="{{ route('register') }}" class="text-orange-400 hover:text-orange-300 font-semibold hover:underline transition">
+                Daftar sekarang
+            </a>
         </p>
         <p class="text-[11px] text-zinc-400">
-            Akun Demo: <span class="font-mono text-emerald-200">demo@moneyflow.test</span> / <span class="font-mono text-emerald-200">password</span>
+            Akun Demo: <span class="font-mono text-emerald-200">demo@moneyflow.test</span> / 
+            <span class="font-mono text-emerald-200">password</span>
         </p>
     </div>
 @endsection

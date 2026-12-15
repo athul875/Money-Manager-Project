@@ -31,7 +31,7 @@
 
             <div>
                 <label for="nama" class="form-label uppercase tracking-wider">
-                    Nama Dompet <span class="text-orange-400">*</span>
+                    Nama Dompet
                 </label>
                 <input type="text" id="nama" name="nama" value="{{ old('nama') }}" required autofocus 
                         class="form-input" placeholder="Contoh: BRI, Dana atau Shopeepay">
@@ -46,7 +46,7 @@
 
             <div>
                 <label for="type" class="form-label uppercase tracking-wider">
-                    Jenis Dompet <span class="text-orange-400">*</span>
+                    Jenis Dompet
                 </label>
                 <select id="type" name="type" required class="form-input">
                     <option value="" disabled {{ old('type') ? '' : 'selected' }}>Piih Jenis...</option>
@@ -55,24 +55,24 @@
                     <option value="E-Wallet" {{ old('type') === 'E-Wallet' ? 'selected' : '' }}>E-Wallet</option>
                 </select>
 
-                @error('nama')
+                @error('type')
                     <p class="text-xs font-medium text-rose-400 mt-1.5">{{ $message }}</p>
                 @enderror
             </div>
 
             <div>
                 <label for="balance" class="form-label uppercase tracking-wider">
-                    Saldo Awal <span class="text-orange-400">*</span>
+                    Saldo Awal
                 </label>
                 <div class="relative">
                     <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-sm font-semibold text-emerald-300 select-none">
                         Rp. 
                     </span>
-                    <input type="number" id="balance" name="balance" value="{{ old('balance') }}" min="0" step="any" required
+                    <input type="number" id="balance" name="balance" value="{{ old('balance', 0) }}" min="0" step="any" required
                             class="form-input pl-11 font-semibold tabular-nums" placeholder="0">
                 </div>
 
-                @error('nama')
+                @error('balance')
                     <p class="text-xs font-medium text-rose-400 mt-1.5">{{ $message }}</p>
                 @enderror
             </div>

@@ -16,7 +16,7 @@
 
         <div>
             <label for="email" class="form-label uppercase tracking-wider">
-                Email Terdaftar <span class="text-orange-400">*</span>
+                Email Terdaftar
             </label>
             <input type="email" id="email" name="email" value="{{ old('email') }}" required autofocus
                 class="form-input" placeholder="demo@moneyflow.test">
@@ -27,7 +27,7 @@
 
         <div>
             <label for="password" class="form-label uppercase tracking-wider">
-                Password Baru <span class="text-orange-400">*</span>
+                Password Baru
             </label>
             <input type="password" id="password" name="password" required class="form-input" placeholder="••••••••">
             <p class="text-xs font-medium text-zinc-400">Minimal 6 karakter</p>
@@ -38,7 +38,7 @@
 
         <div>
             <label for="password_confirmation" class="form-label uppercase tracking-wider">
-                Konfirmasi Password Baru <span class="text-orange-400">*</span>
+                Konfirmasi Password Baru
             </label>
             <input type="password" id="password_confirmation" name="password_confirmation" required class="form-input" placeholder="••••••••">
             <p class="text-xs font-medium text-zinc-400">Ulangi Password Baru</p>

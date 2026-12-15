@@ -3,7 +3,6 @@
 @section('title', 'Dashboard Keuangan')
 
 @section('content')
-    <!-- Header Halaman -->
     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
         <div>
             <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Ringkasan Keuangan</h1>
@@ -20,7 +19,6 @@
         </div>
     </div>
 
-    <!-- 3 Kartu Ringkasan Utama -->
     <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
         <div class="card">
             <div class="flex items-center justify-between mb-3">
@@ -56,7 +54,6 @@
         </div>
     </div>
 
-    <!-- Grid Tengah: Daftar Dompet & Integrasi Public API Kurs -->
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mb-8">
         <!-- Daftar Dompet -->
         <div class="card">
@@ -84,7 +81,6 @@
             </div>
         </div>
 
-        <!-- Konversi Valuta Asing (Public API) -->
         <div class="lg:col-span-2 card flex flex-col justify-between">
             <div>
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
@@ -107,7 +103,6 @@
                 </div>
             </div>
 
-            <!-- Kalkulator Simulasi Kurs -->
             <div class="card-inner">
                 <label for="idrInput" class="form-label">Simulasi Konversi Rupiah (IDR):</label>
                 <div class="flex flex-col sm:flex-row gap-3">
@@ -131,9 +126,7 @@
         </div>
     </div>
 
-    <!-- Grid Bawah: Progres Anggaran & Tabel Transaksi Terbaru -->
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
-        <!-- Target Anggaran -->
         <div class="card">
             <div class="flex items-center justify-between mb-4">
                 <h2 class="text-lg font-semibold tracking-tight text-white">Target Anggaran</h2>
@@ -167,7 +160,6 @@
             </div>
         </div>
 
-        <!-- Tabel 5 Transaksi Terakhir -->
         <div class="lg:col-span-2 card">
             <div class="flex items-center justify-between mb-4">
                 <h2 class="text-lg font-semibold tracking-tight text-white">Transaksi Terakhir</h2>

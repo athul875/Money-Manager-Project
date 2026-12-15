@@ -52,7 +52,9 @@
     <div class="mt-6 pt-4 border-t border-emerald-400/15 text-center">
         <p class="text-xs text-zinc-400">
             Sudah punya akun?
-            <a href="{{ route('login') }}" class="text-orange-400 hover:text-orange-300 font-semibold hover:underline transition">Masuk di sini</a>
+            <a href="{{ route('login') }}" class="text-orange-400 hover:text-orange-300 font-semibold hover:underline transition">
+                Masuk di sini
+            </a>
         </p>
     </div>
 @endsection

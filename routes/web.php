@@ -29,20 +29,5 @@ Route::middleware('auth')->group(function () {
     Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
     
-    Route::get('wallets', [WalletController::class, 'index'])->name('wallets.index');
-
-    // Route::get('/wallets', function () {
-    //     $wallets = Wallet::where('user_id', auth()->id())->get();
-    //     return view('wallets.index', compact('wallets'));
-    // })->name('wallet.index');
-    Route::get('/wallets/create', function () {
-        return view('wallets.create');
-    })->name('wallets.create');
-    Route::get('/wallets/{wallet}/edit', function (Wallet $wallet) {
-        return view('wallets.edit', compact('wallet'));
-    })->name('wallets.edit');
-
-    Route::post('/wallets', fn () => redirect()->route('wallets.index'))->name('wallets.store');
-    Route::put('/wallets/{wallet}', fn () => redirect()->route('wallets.index'))->name('wallets.update');
-    Route::delete('wallets/{wallet}', fn () => redirect()->route('wallets.index'))->name('wallets.destroy');
+    Route::resource('wallets', WalletController::class)->except(['show']);
 });

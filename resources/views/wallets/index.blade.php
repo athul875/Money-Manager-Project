@@ -1,6 +1,6 @@
 @extends ('layouts.app')
 
-@section('title', 'Account & Wallets')
+@section('title', 'Rekening & Dompet')
 
 @section('content')
     <div class="flex items-center justify-between mb-8">

@@ -2,10 +2,10 @@
 @extends('layouts.app')
 
 @section('content')
-<div class="max-w-2xl mx-auto space-y-6">
+<div class="max-w-2xl mx-auto">
 
-    <div>
-        <h1 class="text-2xl font-bold text-white">Tambah Anggaran</h1>
+    <div class="mb-7">
+        <h1 class="text-2xl font-bold tracking-tight text-white">Tambah Anggaran</h1>
         <p class="text-neutral-400 text-sm mt-1">Buat batas pengeluaran untuk kategori tertentu.</p>
     </div>
 

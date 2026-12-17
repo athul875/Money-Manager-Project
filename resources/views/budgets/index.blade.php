@@ -1,13 +1,12 @@
-
 @extends('layouts.app')
 
-@section('content')
-<div class="space-y-6">
+@section('title', 'Budgeting')
 
-    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4">
+@section('content')
+    <div class="flex sm:flex-row sm:justify-between sm:items-center mb-8">
         <div>
-            <h1 class="text-2xl font-bold text-white">Anggaran</h1>
-            <p class="text-sm text-zinc-400 mt-1">Pantau batas pengeluaran bulananmu.</p>
+            <h1 class="text-2xl font-bold tracking-tight text-white">Anggaran Bulanan</h1>
+            <p class="text-sm text-neutral-400 mt-1">Pantau batas pengeluaran bulananmu.</p>
         </div>
 
         <a href="{{ route('budgets.create') }}" class="btn-primary">
@@ -15,33 +14,33 @@
         </a>
     </div>
 
-    <div class="card overflow-hidden">
+    <div class="card">
         <form action="{{ route('budgets.index') }}" method="GET"
-              class="flex flex-col sm:flex-row gap-3 mb-6">
+              class="flex flex-col sm:flex-row items-center justify-self-start gap-4 mb-6">
 
-            <input type="text" name="search"
-                   value="{{ request('search') }}"
-                   placeholder="Cari kategori..."
-                   class="form-input flex-1">
+            <input type="text" name="search" value="{{ request('search') }}"
+                   placeholder="Cari kategori..." class="form-input">
 
-            <button type="submit" class="btn-primary">Cari</button>
+            <button type="submit" class="btn-secondary">Cari</button>
 
-            <a href="{{ route('budgets.index') }}" class="btn-secondary">
-                Reset
-            </a>
+            @if(request('search'))
+                <a href="{{ route('budgets.index') }}" class="text-xs text-neutral-400 hover:text-white transition">
+                    Reset
+                </a>
+            @endif
         </form>
 
         <div class="overflow-x-auto">
             <table class="table-glass min-w-[1000px]">
                 <thead>
                     <tr>
-                        <th class="px-4 text-left">Kategori</th>
-                        <th class="px-4 text-left">Bulan</th>
-                        <th class="px-4 text-left">Batas Anggaran</th>
-                        <th class="px-4 text-left">Terpakai</th>
-                        <th class="px-4 text-left">Sisa</th>
-                        <th class="px-4 text-left">Progress</th>
-                        <th class="px-4 text-left">Aksi</th>
+                        <th class="px-4 ">Kategori</th>
+                        <th class="px-4 ">Bulan</th>
+                        <th class="px-4 text-right">Batas Anggaran</th>
+                        <th class="px-4">Terpakai</th>
+                        <th class="px-4 text-right">Sisa</th>
+                        <th class="px-4 w-16">Progress</th>
+                        <th class="px-4 text-right">Aksi</th>
                     </tr>
                 </thead>
 
@@ -81,7 +80,7 @@
                             {{ \Carbon\Carbon::createFromFormat('Y-m', $budget->month_year)->translatedFormat('F Y') }}
                         </td>
 
-                        <td class="px-4 whitespace-nowrap">
+                        <td class="text-right px-4 whitespace-nowrap">
                             Rp {{ number_format($budget->limit_amount, 0, ',', '.') }}
                         </td>
 
@@ -89,7 +88,7 @@
                             Rp {{ number_format($budget->spent_amount, 0, ',', '.') }}
                         </td>
 
-                        <td class="px-4 whitespace-nowrap {{ $budget->remaining_amount < 0 ? 'text-orange-400' : 'text-emerald-300' }}">
+                        <td class="text-right px-4 whitespace-nowrap {{ $budget->remaining_amount < 0 ? 'text-orange-400' : 'text-emerald-300' }}">
                             Rp {{ number_format($budget->remaining_amount, 0, ',', '.') }}
                         </td>
 
@@ -106,10 +105,11 @@
                             </div>
                         </td>
 
-                        <td class="px-4 whitespace-nowrap">
+                        <td class="text-right px-4 whitespace-nowrap">
                             <div class="flex items-center gap-3">
                                 <a href="{{ route('budgets.edit', $budget->id) }}"
-                                   class="text-emerald-300 hover:text-emerald-200">
+                                    class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-white/20 text-neutral-200 text-xs 
+                                        font-medium border border-white/15 transition">
                                     Edit
                                 </a>
 
@@ -120,7 +120,7 @@
                                     @method('DELETE')
 
                                     <button type="submit"
-                                            class="text-orange-300 hover:text-orange-200">
+                                            class="btn-danger">
                                         Hapus
                                     </button>
                                 </form>

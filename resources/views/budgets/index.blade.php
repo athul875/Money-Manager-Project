@@ -6,7 +6,7 @@
     <div class="flex sm:flex-row sm:justify-between sm:items-center mb-8">
         <div>
             <h1 class="text-2xl font-bold tracking-tight text-white">Anggaran Bulanan</h1>
-            <p class="text-sm text-neutral-400 mt-1">Pantau batas pengeluaran bulananmu.</p>
+            <p class="text-sm text-neutral-400 mt-1 leading-relaxed">Pantau batas pengeluaran bulananmu.</p>
         </div>
 
         <a href="{{ route('budgets.create') }}" class="btn-primary">
@@ -113,14 +113,12 @@
                                     Edit
                                 </a>
 
-                                <form action="{{ route('budgets.destroy', $budget->id) }}"
-                                      method="POST"
+                                <form action="{{ route('budgets.destroy', $budget->id) }}"method="POST"
                                       onsubmit="return confirm('Yakin ingin menghapus anggaran ini?')">
                                     @csrf
                                     @method('DELETE')
 
-                                    <button type="submit"
-                                            class="btn-danger">
+                                    <button type="submit" class="btn-danger">
                                         Hapus
                                     </button>
                                 </form>

@@ -5,10 +5,6 @@
 @section('content')
 <div class="max-w-2xl mx-auto">
     <div class="mb-7">
-        <a href="{{ route('wallets.index') }}" class="inline-flex items-center gap-1.5 text-xs font-medium text-neutral-400 
-                hover:text-emerald-400 transition">
-            Kembali ke Daftar Dompet
-        </a>
         <h1 class="text-2xl font-bold tracking-tight text-white mt-2.5">
             Edit Dompet
         </h1>

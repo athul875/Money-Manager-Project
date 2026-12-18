@@ -6,7 +6,7 @@
     <div class="flex items-center justify-between mb-8">
         <div>
             <h2 class="text-2xl font-bold tracking-tight text-white">Dompet & Rekening</h2>
-            <p class="text-sm text-neutral-400 mt-1">Kelola Tunai, Rekening Bank, & Dompet Digital</p>
+            <p class="text-sm text-neutral-400 mt-1 leading-relaxed">Kelola Tunai, Rekening Bank, & Dompet Digital</p>
         </div>
         <a href="{{ Route::has('wallets.create') ? route('wallets.create') : '#' }}" class="btn-primary">
             + Tambah Dompet
@@ -44,7 +44,7 @@
                 </thead>
                 <tbody>
                     @forelse($wallets as $index => $wallet)
-                        <tr class="hover: bg-white/[0.03] transition">
+                        <tr>
                             <td class="text-neutral-400">{{ $index + 1 }}</td>
                             <td class="font-medium text-white">{{ $wallet->nama }}</td>
                             <td><span class="badge-neutral">{{ $wallet->type }}</span></td>

@@ -5,7 +5,7 @@
 
         <div>
             <h1 class="text-2xl font-bold text-white">Edit Anggaran</h1>
-            <p class="text-neutral-400 text-sm mt-1">Perbarui informasi anggaran '<span>{{ $budget->category }}</span>'.</p>
+            <p class="text-neutral-400 text-sm mt-1 leading-relaxed">Perbarui informasi anggaran '<span>{{ $budget->category }}</span>'.</p>
         </div>
 
         <div class="card">

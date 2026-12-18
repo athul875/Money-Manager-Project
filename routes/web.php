@@ -5,6 +5,7 @@ use App\Http\Controllers\Auth\ForgotPasswordController;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\TransactionController;
 use App\Http\Controllers\WalletController;
 use App\Models\Wallet;
 use Illuminate\Support\Facades\Route;
@@ -31,7 +32,6 @@ Route::middleware('auth')->group(function () {
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
     
     Route::resource('wallets', WalletController::class)->except(['show']);
-});
-Route::middleware('auth')->group(function () {
+    Route::resource('transactions', TransactionController::class)->except(['show']);
     Route::resource('budgets', BudgetController::class)->except(['show']);
 });

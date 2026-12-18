@@ -6,7 +6,7 @@
 
     <div class="mb-7">
         <h1 class="text-2xl font-bold tracking-tight text-white">Tambah Anggaran</h1>
-        <p class="text-neutral-400 text-sm mt-1">Buat batas pengeluaran untuk kategori tertentu.</p>
+        <p class="text-neutral-400 text-sm mt-1 leading-relaxed">Buat batas pengeluaran untuk kategori tertentu.</p>
     </div>
 
     <div class="card">
